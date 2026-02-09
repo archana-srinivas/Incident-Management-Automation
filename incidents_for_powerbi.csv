@@ -1,0 +1,68 @@
+id,number,opened,short_description,closed,state,priority,category,assigned_to,caller,configuration_item,impact,urgency
+1,INC0009009,2018-08-30 01:06:16,Unable to access the shared folder.,,New,4 - Low,Entitlement - Access,,David Miller,,3 - Low,2 - Medium
+2,INC0009005,2018-08-31 21:35:21,Email server is down.,,New,1 - Critical,Platform - Outage,,David Miller,,1 - High,1 - High
+3,INC0009004,2018-09-01 06:13:30,Defect tracking tool is down.,2018-12-09 19:29:09,Closed,3 - Moderate,Software,,David Miller,,3 - Low,1 - High
+4,INC0009003,2018-08-30 02:17:32,Cannot sign into the company portal app,2018-08-30 02:49:17,Closed,3 - Moderate,Entitlement - Access,,David Miller,,2 - Medium,2 - Medium
+5,INC0009002,2018-09-16 05:49:23,My computer is not detecting the headphone device,2018-12-09 19:29:08,Closed,3 - Moderate,Hardware,,David Miller,,2 - Medium,2 - Medium
+6,INC0009001,2018-09-11 20:56:26,Unable to post content on a Wiki page,,New,3 - Moderate,Entitlement - Access,,David Miller,,2 - Medium,2 - Medium
+7,INC0008112,2019-07-29 11:48:43,Assessment :  ATF Assessor,,New,5 - Planning,Inquiry / Help,,survey user,,3 - Low,3 - Low
+8,INC0008111,2019-07-22 14:04:57,ATF : Test1,,New,5 - Planning,Inquiry / Help,,System Administrator,,3 - Low,3 - Low
+9,INC0008001,2021-01-15 13:04:14,ATF:TEST2,,New,5 - Planning,Inquiry / Help,,survey user,,3 - Low,3 - Low
+10,INC0007002,2018-10-16 22:47:51,Need access to the common drive.,,New,4 - Low,Entitlement - Access,,David Miller,,3 - Low,2 - Medium
+11,INC0007001,2018-10-16 22:47:10,Employee payroll application server is down.,,New,1 - Critical,Hardware,,David Miller,,1 - High,1 - High
+12,INC0001990,2020-06-07 09:02:25,Unable to access the personal details section in payroll portal,,On Hold,5 - Planning,Entitlement - Access,,Problem CoordinatorATF,,3 - Low,3 - Low
+13,INC0000601,2025-11-29 01:42:59,The USB port on my PC stopped working,2025-12-31 12:16:39,Closed,5 - Planning,Hardware,,Beth Anglin,*BETH-IBM,3 - Low,3 - Low
+14,INC0000060,2016-12-12 07:19:57,Unable to connect to email,2016-12-13 18:46:44,Closed,3 - Moderate,Connectivity - Network,David Loo,Joe Employee,Storage Area Network 001,2 - Medium,2 - Medium
+15,INC0000059,2016-08-10 09:14:29,Unable to access team file share,,New,3 - Moderate,Entitlement - Access,,Rick Berzle,,2 - Medium,2 - Medium
+16,INC0000058,2016-08-10 09:37:45,Performance problems with email,,New,5 - Planning,Platform - Performance,,Bow Ruggeri,,3 - Low,3 - Low
+17,INC0000057,2016-08-10 09:14:59,Performance problems with wifi,,New,5 - Planning,Connectivity - Network,,Bertie Luby,,3 - Low,3 - Low
+18,INC0000055,2025-11-12 20:47:23,SAP Sales app is not accessible,,In Progress,1 - Critical,Platform - Outage,Beth Anglin,Carol Coughlin,SAP Sales and Distribution,1 - High,1 - High
+19,INC0000054,2015-11-02 12:49:08,SAP Materials Management is slow or there is an outage,,On Hold,1 - Critical,Software,,Christen Mitchell,SAP Materials Management,1 - High,1 - High
+20,INC0000053,2025-11-12 12:48:46,The SAP HR application is not accessible,,In Progress,1 - Critical,Platform - Outage,Beth Anglin,Margaret Grey,SAP Human Resources,1 - High,1 - High
+21,INC0000052,2025-11-12 12:48:40,SAP Financial Accounting application appears to be down,,In Progress,1 - Critical,Software,Fred Luddy,Bud Richman,SAP Financial Accounting,1 - High,1 - High
+22,INC0000051,2025-11-12 12:48:32,Manager can't access SAP Controlling application,,In Progress,1 - Critical,Software,Don Goodliffe,Joe Employee,SAP Controlling,1 - High,1 - High
+23,INC0000050,2025-11-12 13:58:24,Can't access Exchange server - is it down?,,In Progress,1 - Critical,Hardware,Beth Anglin,Jerrod Bennett,EXCH-SD-05,1 - High,1 - High
+24,INC0000049,2025-11-12 13:56:37,Network storage unavailable,,In Progress,2 - High,Network,Don Goodliffe,Beth Anglin,nyc rac nas200,2 - Medium,1 - High
+25,INC0000048,2015-11-02 14:05:36,Having problems with Sales Tools performance,,On Hold,4 - Low,Platform - Performance,ITIL User,Luke Wilson,Sales Force Automation,2 - Medium,3 - Low
+26,INC0000047,2025-11-12 12:53:18,Issue with email,,In Progress,3 - Moderate,Inquiry / Help,Beth Anglin,Joe Employee,*JEMPLOYEE-IBM,2 - Medium,2 - Medium
+27,INC0000046,2025-11-12 14:04:15,Can't access SFA software,,New,3 - Moderate,Software,,Bud Richman,Sales Force Automation,1 - High,3 - Low
+28,INC0000044,2025-09-04 17:47:08,Can't log into SAP from my laptop today,,In Progress,2 - High,Hardware,Fred Luddy,Joe Employee,,1 - High,2 - Medium
+29,INC0000041,2025-09-04 17:44:53,My desk phone does not work,,In Progress,3 - Moderate,Hardware,ITIL User,Bow Ruggeri,,1 - High,3 - Low
+30,INC0000040,2025-09-04 17:42:45,JavaScript error on hiring page of corporate website,,On Hold,3 - Moderate,Inquiry / Help,ITIL User,Bud Richman,WEBSERVER,2 - Medium,2 - Medium
+31,INC0000039,2025-09-04 17:41:01,Trouble getting to Oregon mail server,,New,5 - Planning,Network,,Bud Richman,MailServerUS,3 - Low,3 - Low
+32,INC0000038,2025-09-09 17:36:44,my PDF docs are all locked from editing,2025-09-16 17:37:14,Closed,4 - Low,Software,Luke Wilson,Bow Ruggeri,Adobe Acrobat 7.0.3 and Reader 7.0.3 Update,2 - Medium,3 - Low
+33,INC0000037,2025-09-04 17:34:56,Request for a new service,2025-09-04 17:35:39,In Progress,3 - Moderate,Inquiry / Help,Howard Johnson,Sam Sorokin,EFOWEB,1 - High,3 - Low
+34,INC0000036,2025-09-09 17:33:49,Issue with networking,2025-09-13 17:34:21,Closed,5 - Planning,Network,Luke Wilson,Carol Coughlin,DatabaseServer2,3 - Low,3 - Low
+35,INC0000035,2025-09-12 17:32:47,Reset my password,2025-09-15 17:33:33,Closed,5 - Planning,Entitlement - Authentication,Luke Wilson,Natasha Ingram,CALLXPR1,3 - Low,3 - Low
+36,INC0000034,2025-08-16 13:25:29,Does not look like a backup occurred last night,2025-08-17 17:26:41,Closed,1 - Critical,Software,David Loo,Rick Berzle,,1 - High,1 - High
+37,INC0000033,2025-08-19 15:22:52,File Server is 80% full - Needs upgrade,2025-08-19 17:24:08,Closed,1 - Critical,Inquiry / Help,Don Goodliffe,David Loo,,1 - High,1 - High
+38,INC0000032,2025-08-25 17:19:36,EMAIL Server Down Again,2025-08-25 17:35:27,Closed,5 - Planning,Platform - Outage,David Loo,Joe Employee,,3 - Low,3 - Low
+39,INC0000031,2025-08-07 17:18:03,Need help with Remedy. Can we configure UI?,2025-08-07 17:30:02,In Progress,1 - Critical,Inquiry / Help,David Loo,Joe Employee,,1 - High,1 - High
+40,INC0000030,2025-09-10 17:01:12,Lost connection to the wireless network,2025-09-10 18:02:14,Closed,5 - Planning,Hardware,David Loo,Rick Berzle,,3 - Low,3 - Low
+41,INC0000029,2025-09-02 17:00:44,I can't get my weather report,,In Progress,5 - Planning,Inquiry / Help,Don Goodliffe,Charlie Whitherspoon,WeatherBug,3 - Low,3 - Low
+42,INC0000028,2025-08-26 16:58:00,My disk is still having issues. Can't delete a file,2025-08-31 16:58:58,Closed,5 - Planning,Inquiry / Help,Don Goodliffe,Rick Berzle,,3 - Low,3 - Low
+43,INC0000027,2025-08-31 16:55:55,Please remove the latest hotfix from my PC,2025-09-04 16:59:20,In Progress,2 - High,Software,ITIL User,Fred Luddy,Windows XP Hotfix (SP2) Q817606,1 - High,2 - Medium
+44,INC0000026,2025-08-17 16:54:59,Seem to have an issue with my hard drive...,2025-08-19 16:56:53,Closed,5 - Planning,Hardware,Don Goodliffe,Rick Berzle,,3 - Low,3 - Low
+45,INC0000025,2025-08-12 16:53:46,Need to add more memory to laptop,2025-08-30 16:55:10,In Progress,1 - Critical,Hardware,ITIL User,Don Goodliffe,IBM-T42-DLG,1 - High,1 - High
+46,INC0000024,2025-09-15 16:52:52,Issue with a web page on wiki,2025-09-15 16:53:08,Closed,5 - Planning,Inquiry / Help,ITIL User,Fred Luddy,,3 - Low,3 - Low
+47,INC0000021,2025-09-09 16:52:01,New employee hire,2025-09-14 16:52:17,Closed,5 - Planning,Inquiry / Help,Beth Anglin,Fred Luddy,,3 - Low,3 - Low
+48,INC0000020,2025-09-01 16:51:35,"I need a replacement iPhone, please",,In Progress,5 - Planning,Inquiry / Help,ITIL User,Fred Luddy,,3 - Low,3 - Low
+49,INC0000019,2025-08-22 16:44:39,Can't launch 64-bit Windows 7 virtual machine,2025-08-28 16:45:37,In Progress,2 - High,Software,Bud Richman,Fred Luddy,,2 - Medium,1 - High
+50,INC0000018,2025-08-20 16:42:46,Sales forecast spreadsheet is READ ONLY,2025-08-21 16:44:21,In Progress,1 - Critical,Inquiry / Help,ITIL User,Taylor Vreeland,,1 - High,1 - High
+51,INC0000017,2015-08-12 16:41:00,How do I create a sub-folder,,On Hold,1 - Critical,Inquiry / Help,Fred Luddy,Joe Employee,,1 - High,1 - High
+52,INC0000016,2025-08-14 16:40:23,Rain is leaking on main DNS Server,2025-08-30 16:40:40,In Progress,1 - Critical,Hardware,ITIL User,Bow Ruggeri,,1 - High,1 - High
+53,INC0000015,2025-08-19 16:38:46,I can't launch my VPN client since the last software update,2025-08-24 16:39:10,In Progress,1 - Critical,Software,Don Goodliffe,Fred Luddy,Saints and Sinners Bingo,1 - High,1 - High
+54,INC0000014,2025-08-08 16:37:35,Missing my home directory,2025-12-03 18:17:59,Closed,1 - Critical,Inquiry / Help,Bud Richman,Bow Ruggeri,,1 - High,1 - High
+55,INC0000013,2025-09-14 16:15:58,EMAIL is slow when an attachment is involved,2025-09-15 16:18:40,Closed,1 - Critical,Platform - Performance,David Loo,Joe Employee,,1 - High,1 - High
+56,INC0000012,2025-08-18 16:07:00,Customer didn't receive eFax,2025-09-10 16:12:02,Closed,5 - Planning,Software,David Loo,Don Goodliffe,eFax,3 - Low,3 - Low
+57,INC0000011,2025-09-10 16:01:12,Need new Blackberry set up,2025-09-14 16:02:54,Closed,3 - Moderate,Inquiry / Help,ITIL User,Don Goodliffe,,2 - Medium,2 - Medium
+58,INC0000010,2025-09-03 15:53:02,Need Oracle 10GR2 installed,2025-09-08 15:54:55,Closed,4 - Low,Database,Don Goodliffe,Fred Luddy,,2 - Medium,3 - Low
+59,INC0000009,2025-09-09 15:50:23,Reset my password,2025-09-10 15:55:16,Closed,1 - Critical,Entitlement - Authentication,David Loo,Rick Berzle,,1 - High,1 - High
+60,INC0000008,2025-09-10 16:08:39,Printer in my office is out of toner,2025-09-15 16:08:57,Closed,1 - Critical,Hardware,ITIL User,Joe Employee,,1 - High,1 - High
+61,INC0000007,2015-08-12 16:08:24,Need access to sales DB for the West,,On Hold,1 - Critical,Database,David Loo,Joe Employee,,1 - High,1 - High
+62,INC0000006,2025-09-02 16:08:05,Hangs when trying to print VISIO document,2025-09-15 17:36:40,Closed,1 - Critical,Software,Howard Johnson,Joe Employee,,1 - High,1 - High
+63,INC0000005,2025-08-29 16:06:52,CPU load high for over 10 minutes,2025-12-03 18:17:59,Closed,1 - Critical,Hardware,Bud Richman,Alejandro Mascall,ApplicationServerPeopleSoft,1 - High,1 - High
+64,INC0000004,2025-09-09 15:49:22,Forgot email password,2025-09-10 17:40:24,Closed,1 - Critical,Entitlement - Authentication,Bud Richman,Fred Luddy,,1 - High,1 - High
+65,INC0000003,2025-09-03 16:07:30,Wireless access is down in my area,,In Progress,1 - Critical,Network,Beth Anglin,Joe Employee,,1 - High,1 - High
+66,INC0000002,2025-08-27 16:07:12,Network file shares access issue,,On Hold,1 - Critical,Network,Howard Johnson,Fred Luddy,FileServerFloor2,1 - High,1 - High
+67,INC0000001,2025-09-02 16:09:51,Can't read email,2025-09-03 16:10:06,Closed,1 - Critical,Network,Charlie Whitherspoon,Fred Luddy,MailServerUS,1 - High,1 - High
