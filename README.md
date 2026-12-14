@@ -1,4 +1,4 @@
-# Technology-Driven Incident Management & Automation
+# Incident Management & Automation
 
 **End-to-end incident management system for electronic trading platforms using ServiceNow, SQL, Python, Excel, and Power BI**
 
